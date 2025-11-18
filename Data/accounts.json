@@ -1,0 +1,27 @@
+[
+	{
+		"pin": 9090,
+		"balance": 7000,
+		"name": "Harsh",
+		"accountNumber": 10101,
+		"transactions": [
+			{
+				"amount": 1000,
+				"type": "WITHDRAW",
+				"timestamp": "2025-11-10 22:37:08"
+			},
+			{
+				"amount": 3000,
+				"type": "DEPOSIT",
+				"timestamp": "2025-11-10 22:36:57"
+			}
+		]
+	},
+	{
+		"pin": 9090,
+		"balance": 10000,
+		"name": "Amit",
+		"accountNumber": 20202,
+		"transactions": []
+	}
+]
